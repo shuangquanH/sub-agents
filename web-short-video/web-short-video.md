@@ -56,7 +56,7 @@ intake → director → ┬─ storyboarder ─┐
 所有路径相对**项目根目录**（即当前工作目录，`roots.base` 定义 agent 安装根，整库移动时只改它）。占位符 `<canvas>` / `<styles_prompts>` / `<remotion>` / `<shared>` 从 `state.json.roots` 的 `base` 与各键拼接：`<X>` = `<base>/<roots.X>`。
 当前 `base = .codebuddy/agents/web-short-video`，故：
 - `<canvas>` = `.codebuddy/agents/web-short-video/motion-showreel`
-- `<styles_prompts>` = `.codebuddy/agents/web-short-video/code-motion-prompts-skill`
+- `<styles_prompts>` = `.codebuddy/agents/web-short-video/code-motion-prompts`
 - `<remotion>` = `.codebuddy/agents/web-short-video/video-shotcraft`
 - `<shared>` = `.codebuddy/agents/web-short-video/shared`（`state.json` 模板在此）
 

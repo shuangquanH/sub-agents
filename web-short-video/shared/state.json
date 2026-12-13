@@ -7,7 +7,7 @@
   "roots": {
     "base": ".codebuddy/agents/web-short-video",
     "canvas": "motion-showreel",
-    "styles_prompts": "code-motion-prompts-skill",
+    "styles_prompts": "code-motion-prompts",
     "remotion": "video-shotcraft",
     "shared": "shared"
   },

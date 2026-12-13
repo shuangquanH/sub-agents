@@ -1,5 +1,5 @@
 ---
-name: code-motion-prompts-skill
+name: code-motion-prompts
 description: 使用 341 种风格提示词和参考静帧制作代码动画、HTML 动效或视频；支持按编号选型、组合风格、生成可编辑动画并渲染成片。
 metadata:
   author: shuangquanH
