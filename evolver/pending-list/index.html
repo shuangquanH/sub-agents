@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>待定列表</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="app">
+    <header class="app__header">
+      <div class="app__heading">
+        <h1 class="app__title">待定列表</h1>
+        <p class="app__subtitle">把要做的事记下来，逐项完成</p>
+      </div>
+      <div class="stats" aria-live="polite">
+        <span class="stats__item"><strong id="stat-pending">0</strong> 待定</span>
+        <span class="stats__divider"></span>
+        <span class="stats__item"><strong id="stat-done">0</strong> 已完成</span>
+      </div>
+    </header>
+
+    <form class="composer" id="composer" autocomplete="off">
+      <input
+        class="composer__input"
+        id="composer-input"
+        type="text"
+        maxlength="120"
+        placeholder="添加一个待定项，回车确认…"
+        aria-label="待定项内容"
+        required
+      >
+      <button class="composer__button" type="submit">添加</button>
+    </form>
+
+    <nav class="filters" id="filters" aria-label="筛选待定项">
+      <button class="filter is-active" type="button" data-filter="all" aria-pressed="true">全部</button>
+      <button class="filter" type="button" data-filter="pending" aria-pressed="false">待定</button>
+      <button class="filter" type="button" data-filter="done" aria-pressed="false">已完成</button>
+      <button class="filters__clear" id="clear-done" type="button">清除已完成</button>
+    </nav>
+
+    <ul class="list" id="list"></ul>
+
+    <p class="empty" id="empty" hidden>
+      <span class="empty__icon" aria-hidden="true">✓</span>
+      <span id="empty-text">还没有待定项，在上面添加一个吧。</span>
+    </p>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>

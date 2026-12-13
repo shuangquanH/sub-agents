@@ -1,0 +1,98 @@
+{
+  "schema_version": "1.0",
+  "slug": "<project-slug>",
+  "created_at": "<ISO-8601>",
+  "updated_at": "<ISO-8601>",
+
+  "roots": {
+    "base": ".codebuddy/agents/web-short-video",
+    "canvas": "motion-showreel",
+    "styles_prompts": "code-motion-prompts-skill",
+    "remotion": "video-shotcraft",
+    "shared": "shared"
+  },
+
+  "task": {
+    "intent": "lookup | sfx-only | style-clip | full-showreel | product-promo | null",
+    "mode": "template | autonomous | collaborative | null",
+    "engine": "canvas | remotion | null",
+    "asset_library": "styles-prompts | styles-craft | shot-cards | null",
+    "brief": "",
+    "must_have": [],
+    "params": {
+      "duration_sec": null,
+      "aspect": "horizontal | vertical | square | null",
+      "resolution": null,
+      "fps": null,
+      "bgm_source": "ai | user | none | null",
+      "sfx_source": "ai | user | none | null",
+      "narration": "none | tts | recording | null"
+    }
+  },
+
+  "stage": "init | intake | directing | storyboarding | visual | audio | editing | qa | delivered",
+
+  "confirmations": {
+    "requirements": { "status": "pending | confirmed", "at": null, "note": "" },
+    "style_direction": { "status": "pending | confirmed | waived", "at": null, "note": "" },
+    "preview_export": { "status": "pending | confirmed | waived", "at": null, "note": "" },
+    "waivers": ""
+  },
+
+  "agents": {
+    "intake": "idle | running | done | blocked",
+    "director": "idle | running | done | blocked",
+    "storyboarder": "idle | running | done | blocked",
+    "visual_assets": "idle | running | done | blocked",
+    "audio": "idle | running | done | blocked",
+    "editor": "idle | running | done | blocked",
+    "qa": "idle | running | done | blocked"
+  },
+
+  "assets": {
+    "manifest": null,
+    "design_spec": null,
+    "benchmarks": null,
+    "selected_styles": [],
+    "selected_shot_cards": [],
+    "styleframes": null,
+    "license_tags": {
+      "code-motion-prompts": "noncommercial_no_paid_packaging",
+      "motion-showreel": "per_project_review",
+      "video-shotcraft": "commercial_ok_remotion_license_separate"
+    }
+  },
+
+  "artifacts": {
+    "brief": null,
+    "direction": null,
+    "storyboard": null,
+    "audio_timeline": null,
+    "narration_timeline": null,
+    "timeline_js": null,
+    "source_dir": null,
+    "workspace_url": null,
+    "mp4": null,
+    "mp4_no_bgm": null,
+    "poster": null,
+    "jianying_project": null,
+    "qa_report": null
+  },
+
+  "specs": {
+    "expect_size": null,
+    "expect_fps": null,
+    "expect_duration": null,
+    "audio_required": null,
+    "loop": false
+  },
+
+  "quality": {
+    "technical_check": "not_run | pass | fail",
+    "independent_review": "not_run | pass | fail",
+    "license_check": "not_run | pass | fail",
+    "blockers": []
+  },
+
+  "messages": []
+}
